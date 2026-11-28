@@ -20,7 +20,8 @@ function Home(){
                   <img src={salon} alt="Inside Hollywood Nails" />
                 </a>  
                 <h2>Our Story</h2>
-                <p>blah blah blah</p>
+                <p>What began as a passion for nail care and creativity grew into a welcoming space where beauty meets comfort. Discover the journey behind our salon and what inspires us every day.</p>
+                <a className="gallery-card-link" href="/about">About Us</a>
             </article>  
         
             <article className="gallery-card">
@@ -28,7 +29,8 @@ function Home(){
                   <img src={paintingNails} alt="Nail tech painting nails" />
                 </a>
                 <h2>Services</h2>
-                <p>Manicures and Pedicures</p>
+                <p>From classic manicures to stunning nail art, explore our range of professional nail care services designed to complement your unique style.</p>
+                <a className="gallery-card-link" href="/services">Services</a>
             </article>
         
             <article className="gallery-card">
@@ -37,6 +39,7 @@ function Home(){
                 </a>
                 <h2>Location</h2>
                 <p>We're located inside the Morgantown Mall just across Dunhams!</p>
+                <a className="gallery-card-link" href="/contact">Visit Us</a>
             </article>
         
         </div>
